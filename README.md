@@ -1,4 +1,5 @@
 # ReplayLens
+[![CI](https://github.com/k-kj0/wizgame/actions/workflows/ci.yml/badge.svg)](https://github.com/k-kj0/wizgame/actions/workflows/ci.yml)
 
 **Regression testing, continuous drift monitoring, and release gates for AI agents and inference endpoints.** Record agent runs, replay them against a changed prompt or model, and track changes across outputs, tool calls, rule violations, cost, and latency.
 
