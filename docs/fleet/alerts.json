@@ -1,0 +1,12 @@
+[
+  {
+    "level": "critical",
+    "subject": "northwind",
+    "message": "health 23.2: pass rate 60%, pass rate fell more than 10 points, usage down 55% week over week"
+  },
+  {
+    "level": "warning",
+    "subject": "umbrella",
+    "message": "health 55.0: no runs this week"
+  }
+]
